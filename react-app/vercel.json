@@ -6,7 +6,27 @@
       "destination": "https://asanalist-capstone.vercel.app/api/:path*"
     },
     {
-      "source": "/(.*)",
+      "source": "/login",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/sign-up",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/tasks",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/users/:userId",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/projects/:projectId",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/new/:page",
       "destination": "/index.html"
     }
   ]
